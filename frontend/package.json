@@ -1,0 +1,14 @@
+{
+  "name": "crm-frontend",
+  "version": "0.1.0",
+  "private": true,
+  "dependencies": {
+    "react": "18.2.0",
+    "react-dom": "18.2.0",
+    "axios": "1.4.0"
+  },
+  "scripts": {
+    "start": "node ./start.js",
+    "build": "echo 'No real build \u2014 this is a placeholder for demo'"
+  }
+}
